@@ -9,15 +9,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body data-page="download">
+<body data-page="download" class="fx-exact">
   <div id="site-header"></div>
   <script src="js/header.js"></script>
   <main id="content">
     <section class="page-hero">
-      <div class="container">
-        <h1>Download FalconX-Fast VPN Proxy</h1>
-        <p>Windows and Linux download the client from this page. Android installs from Google Play. macOS, iOS, and the router applet continue to a demo signup.</p>
+      <div class="container hero-with-art">
+        <div>
+          <p class="fx-kicker">Apps</p>
+          <h1>Download <em>FalconX</em></h1>
+          <p>Windows and Linux download the client from this page. Android installs from Google Play. macOS, iOS, and the router applet continue to a demo signup.</p>
+        </div>
+        <figure class="page-art scene"><img src="images/pages/page-download.png" alt="A falcon landing beside a closed laptop and a dark phone"></figure>
       </div>
     </section>
     <section class="block">
@@ -90,18 +95,18 @@
         <h2 class="download-next"><span class="plat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>Inside the Android app</h2>
         <p class="muted">Scroll sideways to see each screen.</p>
         <div class="shot-row preview" aria-label="FalconX-Fast VPN Proxy app screenshots" tabindex="0">
-          <figure><img src="images/app-servers.png" alt="Server list in the FalconX-Fast VPN Proxy app"><figcaption>Servers</figcaption></figure>
-          <figure><img src="images/app-about.png" alt="About screen of the FalconX-Fast VPN Proxy app"><figcaption>About</figcaption></figure>
-          <figure><img src="images/app-secure.png" alt="Secure connection screen"><figcaption>Secure</figcaption></figure>
-          <figure><img src="images/app-connect.png" alt="Not connected screen"><figcaption>Connect</figcaption></figure>
-          <figure><img src="images/app-fast.png" alt="Fast connection screen"><figcaption>Fast</figcaption></figure>
-          <figure><img src="images/app-support.png" alt="Support screen"><figcaption>Support</figcaption></figure>
+          <figure><img src="images/kit/phone-locations.png" alt="Server list in the FalconX-Fast VPN Proxy app"><figcaption>Servers</figcaption></figure>
+          <figure><img src="images/kit/phone-home.png" alt="Home screen of the FalconX-Fast VPN Proxy app"><figcaption>About</figcaption></figure>
+          <figure><img src="images/kit/phone-security.png" alt="Secure connection screen"><figcaption>Secure</figcaption></figure>
+          <figure><img src="images/kit/phone-connected.png" alt="Connected screen"><figcaption>Connect</figcaption></figure>
+          <figure><img class="desk" src="images/kit/desk-stats.png" alt="Connection statistics"><figcaption>Fast</figcaption></figure>
+          <figure><img class="desk" src="images/kit/desk-security.png" alt="Security and settings"><figcaption>Support</figcaption></figure>
         </div>
       </div>
     </section>
   </main>
   <div id="site-footer"></div>
   <script src="js/footer.js"></script>
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

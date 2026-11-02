@@ -9,23 +9,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body data-page="tools">
+<body data-page="tools" class="fx-exact">
   <div id="site-header"></div>
   <script src="js/header.js"></script>
   <main id="content">
-    <section class="page-hero"><div class="container"><h1>Extra tools</h1><p>Checks you can run in this browser. Nothing here scans other people’s machines.</p></div></section>
+    <section class="page-hero"><div class="container hero-with-art"><div><p class="fx-kicker">Checks</p><h1>Extra <em>tools</em></h1><p>Checks you can run in this browser. Nothing here scans other people’s machines.</p></div><figure class="page-art scene"><img src="images/pages/page-tools.png" alt="A falcon centered in a thin gold compass ring"></figure></div></section>
     <section class="block"><div class="container card-grid">
-      <article class="card" id="ip"><h3>What is my IP</h3><p>Asks a public lookup service for the address it sees.</p><button class="btn btn-solid" type="button" id="ip-btn">Check address</button><p id="ip-out" class="help"></p></article>
-      <article class="card" id="leak"><h3>VPN leak notes</h3><p>A leak test compares your public address, DNS, and WebRTC address. On this demo, compare the IP result with the city you selected in a real client. If they differ, the tunnel is not the path in use.</p></article>
-      <article class="card" id="password"><h3>Password strength</h3><p>Checked only on this page. The value is not sent anywhere.</p><input id="password-check" type="password" placeholder="Type a sample password" autocomplete="new-password"><div class="meter" aria-hidden="true"><span id="meter"></span></div><p id="pass-label" class="help">Type to check strength locally</p></article>
-      <article class="card" id="ports"><h3>Port notes</h3><p>Port forwarding is enabled per device from the member area on supported cities. This page does not probe ports on any host.</p></article>
-      <article class="card" id="ipv6"><h3>IPv6 check</h3><p>If a network gives you an IPv6 address while the VPN only covers IPv4, traffic can leave outside the tunnel. FalconX-Fast VPN Proxy apps disable that path while connected. This browser page cannot toggle it for you.</p></article>
-      <article class="card" id="dns"><h3>DNS check</h3><p>While FalconX-Fast VPN Proxy is connected, name lookups should go to FalconX-Fast VPN Proxy resolvers. If a leak test shows your ISP’s resolvers, reconnect with App Guard enabled.</p></article>
+      <article class="card" id="ip"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg></span><h3>What is my IP</h3><p>Asks a public lookup service for the address it sees.</p><button class="btn btn-solid" type="button" id="ip-btn">Check address</button><p id="ip-out" class="help"></p></article>
+      <article class="card" id="leak"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 4v5c0 5-3.4 7.8-8 9-4.6-1.2-8-4-8-9V7l8-4z"/><path d="M12 8v5"/><circle cx="12" cy="16" r="0.7" fill="currentColor"/></svg></span><h3>VPN leak notes</h3><p>A leak test compares your public address, DNS, and WebRTC address. On this demo, compare the IP result with the city you selected in a real client. If they differ, the tunnel is not the path in use.</p></article>
+      <article class="card" id="password"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="14" r="3"/><path d="M11 14h9l-2 2 2 2"/></svg></span><h3>Password strength</h3><p>Checked only on this page. The value is not sent anywhere.</p><input id="password-check" type="password" placeholder="Type a sample password" autocomplete="new-password"><div class="meter" aria-hidden="true"><span id="meter"></span></div><p id="pass-label" class="help">Type to check strength locally</p></article>
+      <article class="card" id="ports"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 8V4h8v4"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 14h6"/></svg></span><h3>Port notes</h3><p>Port forwarding is enabled per device from the member area on supported cities. This page does not probe ports on any host.</p></article>
+      <article class="card" id="ipv6"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h16M4 16h16M8 4l-2 16M18 4l-2 16"/></svg></span><h3>IPv6 check</h3><p>If a network gives you an IPv6 address while the VPN only covers IPv4, traffic can leave outside the tunnel. FalconX-Fast VPN Proxy apps disable that path while connected. This browser page cannot toggle it for you.</p></article>
+      <article class="card" id="dns"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 4v5c0 5-3.4 7.8-8 9-4.6-1.2-8-4-8-9V7l8-4z"/><path d="M8 12h8"/></svg></span><h3>DNS check</h3><p>While FalconX-Fast VPN Proxy is connected, name lookups should go to FalconX-Fast VPN Proxy resolvers. If a leak test shows your ISP’s resolvers, reconnect with App Guard enabled.</p></article>
     </div></section>
   </main>
   <div id="site-footer"></div>
   <script src="js/footer.js"></script>
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

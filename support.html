@@ -9,51 +9,101 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body data-page="support">
+<body data-page="support" class="fx-exact">
   <div id="site-header"></div>
   <script src="js/header.js"></script>
   <main id="content">
-    <section class="page-hero"><div class="container"><h1>Support</h1><p>Answers for setup, billing, and the protocols. The desk is staffed all day on a real deployment. This page stores messages only in your browser.</p></div></section>
+    <section class="page-hero"><div class="container hero-with-art"><div><p class="fx-kicker">Help desk</p><h1><em>Support</em></h1><p>Answers for setup, billing, and the protocols. The desk is staffed all day on a real deployment. This page stores messages only in your browser.</p></div><figure class="page-art scene"><img src="images/pages/page-support.png" alt="A falcon carrying a lantern through a night sky"></figure></div></section>
     <section class="block"><div class="container prose">
-      <h2>FAQ</h2>
-      <div class="faq-item"><button type="button" aria-expanded="false">How many devices can connect?<span>+</span></button><div class="a" hidden>A personal plan allows five devices online at the same time. VIP raises that to seven. Business is billed per seat.</div></div>
-      <div class="faq-item"><button type="button" aria-expanded="false">What is Shadow Mode?<span>+</span></button><div class="a" hidden>Shadow Mode is FalconX-Fast VPN Proxy’s protocol option for networks that interfere with ordinary VPN traffic. Turn it on in the app when a standard protocol will not connect.</div></div>
-      <div class="faq-item"><button type="button" aria-expanded="false">Do you keep activity logs?<span>+</span></button><div class="a" hidden>The published policy says FalconX-Fast VPN Proxy does not keep a record of sites visited or traffic contents. Account and payment records are kept for billing. Read the privacy page for the demo wording.</div></div>
-      <div class="faq-item"><button type="button" aria-expanded="false">Can I get a refund?<span>+</span></button><div class="a" hidden>The demo refund window is 7 days on first-time personal plans if the apps were not a fit. Details are on the refund page.</div></div>
-      <h2 id="wiki" style="margin-top:36px">Wiki</h2>
+      <nav class="help-jump" aria-label="On this page">
+        <a href="#faq">FAQ</a>
+        <a href="#wiki">Guides</a>
+        <a href="#videos">Videos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <h2 id="faq">FAQ</h2>
+      <label class="faq-search">Search questions
+        <input id="faq-find" type="search" placeholder="Devices, refund, Shadow Mode" autocomplete="off">
+      </label>
+      <p id="faq-empty" class="help" hidden>No matching question. <a class="text-link" href="#contact">Contact the desk</a> instead.</p>
+      <div class="faq-list">
+        <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-devices">How many devices can connect?<span aria-hidden="true">+</span></button><div class="a" id="faq-devices" hidden>A personal plan allows five devices online at the same time. VIP raises that to seven. Business is billed per seat. Compare them on the <a class="text-link" href="pricing.html">pricing page</a>.</div></div>
+        <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-shadow">What is Shadow Mode?<span aria-hidden="true">+</span></button><div class="a" id="faq-shadow" hidden>Shadow Mode is FalconX-Fast VPN Proxy’s protocol option for networks that interfere with ordinary VPN traffic. Turn it on in the app when a standard protocol will not connect. The choices are listed on the <a class="text-link" href="protocols.html#shadow">protocols page</a>.</div></div>
+        <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-logs">Do you keep activity logs?<span aria-hidden="true">+</span></button><div class="a" id="faq-logs" hidden>The published policy says FalconX-Fast VPN Proxy does not keep a record of sites visited or traffic contents. Account and payment records are kept for billing. Read the <a class="text-link" href="privacy.html">privacy page</a> for the demo wording.</div></div>
+        <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-refund">Can I get a refund?<span aria-hidden="true">+</span></button><div class="a" id="faq-refund" hidden>The demo refund window is 7 days on first-time personal plans if the apps were not a fit. Details are on the <a class="text-link" href="refund.html">refund page</a>.</div></div>
+      </div>
+
+      <h2 id="wiki">Guides</h2>
       <div class="card-grid">
-        <article class="card"><h3>First connection</h3><p>Install, sign in, pick a city, and leave the kill switch on if you are on a network you do not trust.</p></article>
-        <article class="card"><h3>Router applet</h3><p>Flash only the build listed for your model. The applet then covers every device on that Wi-Fi.</p></article>
-        <article class="card"><h3>Protocols</h3><p>Start with WireGuard. Switch to OpenWeb or Shadow Mode when the network blocks the first choice.</p></article>
+        <a class="card help-card" href="download.html"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v7"/><path d="M7.2 6.8a7 7 0 1 0 9.6 0"/></svg></span><h3>First connection</h3><p>Install, sign in, pick a city, and leave the kill switch on if you are on a network you do not trust.</p><span class="text-link">Open the apps page</span></a>
+        <a class="card help-card" href="routers.html"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 10a7 7 0 0 1 14 0"/><path d="M8 13a4 4 0 0 1 8 0"/><circle cx="12" cy="16" r="1.2" fill="currentColor"/></svg></span><h3>Router applet</h3><p>Flash only the build listed for your model. The applet then covers every device on that Wi-Fi.</p><span class="text-link">See router notes</span></a>
+        <a class="card help-card" href="protocols.html"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Protocols</h3><p>Start with WireGuard. Switch to OpenWeb or Shadow Mode when the network blocks the first choice.</p><span class="text-link">Compare protocols</span></a>
       </div>
-      <h2 id="videos" style="margin-top:36px">Video tutorials</h2>
-      <div class="links-inline">
-        <button class="btn btn-ghost" type="button" data-video="Install on Windows">Install on Windows</button>
-        <button class="btn btn-ghost" type="button" data-video="Turn on Shadow Mode">Turn on Shadow Mode</button>
-        <button class="btn btn-ghost" type="button" data-video="Share via a router">Share via a router</button>
+
+      <h2 id="videos">Video tutorials</h2>
+      <p>Each walkthrough stays on this page. Nothing is downloaded.</p>
+      <div class="help-videos">
+        <article>
+          <h3>Install on Windows</h3>
+          <p>From the download through the first connection.</p>
+          <button class="btn btn-ghost" type="button" data-video="Install on Windows" aria-label="Play: Install on Windows">Play</button>
+        </article>
+        <article>
+          <h3>Turn on Shadow Mode</h3>
+          <p>What to switch when a standard protocol will not connect.</p>
+          <button class="btn btn-ghost" type="button" data-video="Turn on Shadow Mode" aria-label="Play: Turn on Shadow Mode">Play</button>
+        </article>
+        <article>
+          <h3>Share via a router</h3>
+          <p>One tunnel for the phones and TVs on that Wi-Fi.</p>
+          <button class="btn btn-ghost" type="button" data-video="Share via a router" aria-label="Play: Share via a router">Play</button>
+        </article>
       </div>
-      <h2 id="contact" style="margin-top:36px">Contact</h2>
+
+      <h2 id="contact">Contact</h2>
+      <p>The note is saved in this browser only. Pick the topic that matches the question.</p>
       <form id="contact-form" class="form">
-        <label>Name<input name="name" required></label>
-        <label>Email<input name="email" type="email" required></label>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
         <label>Topic<select name="topic"><option>Setup</option><option>Billing</option><option>Router</option><option>Something else</option></select></label>
         <label>Message<textarea name="message" required></textarea></label>
         <button class="btn btn-solid" type="submit">Send</button>
       </form>
-      <p class="banner" id="contact-msg" hidden>Saved in this browser. Nothing was sent to a server.</p>
-      <h2 id="bounty" style="margin-top:36px">Bug bounty</h2>
+      <p class="banner" id="contact-msg" role="status" tabindex="-1" hidden>Saved in this browser. Nothing was sent to a server.</p>
+
+      <h2 id="bounty">Bug bounty</h2>
       <p>Describe a problem in the demo site. Do not include exploit steps for other people’s systems. Reports stay in this browser.</p>
       <form id="bounty-form" class="form">
         <label>Summary<input name="summary" required></label>
-        <label>What happened<textarea required></textarea></label>
+        <label>What happened<textarea name="details" required></textarea></label>
         <button class="btn btn-solid" type="submit">File report</button>
       </form>
-      <p class="banner" id="bounty-msg" hidden>Report noted locally. Thank you.</p>
+      <p class="banner" id="bounty-msg" role="status" tabindex="-1" hidden>Report noted locally. Thank you.</p>
     </div></section>
   </main>
   <div id="site-footer"></div>
   <script src="js/footer.js"></script>
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script>
+    (function () {
+      var find = document.getElementById("faq-find");
+      var empty = document.getElementById("faq-empty");
+      var items = [].slice.call(document.querySelectorAll(".faq-item"));
+      if (!find) return;
+      find.addEventListener("input", function () {
+        var query = find.value.trim().toLowerCase();
+        var shown = 0;
+        items.forEach(function (item) {
+          var hit = !query || item.textContent.toLowerCase().indexOf(query) !== -1;
+          item.hidden = !hit;
+          if (hit) shown += 1;
+        });
+        empty.hidden = shown !== 0;
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -9,20 +9,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body data-page="vpn">
+<body data-page="vpn" class="fx-exact">
   <div id="site-header"></div>
   <script src="js/header.js"></script>
   <main id="content">
-    <section class="page-hero"><div class="container"><h1>What is a VPN?</h1><p>A virtual private network is an encrypted path from your device to a server you choose.</p></div></section>
+    <section class="page-hero"><div class="container hero-with-art"><div><p class="fx-kicker">Basics</p><h1>What is a <em>VPN?</em></h1><p>A virtual private network is an encrypted path from your device to a server you choose.</p></div><figure class="page-art scene"><img src="images/pages/page-vpn.png" alt="A falcon flying through a spiral of gold light"></figure></div></section>
     <section class="block"><div class="container prose">
-      <p>Without a VPN, the local network can see which servers you contact. With FalconX-Fast VPN Proxy connected, that network sees a single encrypted session to a FalconX-Fast VPN Proxy server. Websites see the server’s address instead of yours.</p>
-      <p>A VPN does not make every account anonymous. Sites where you sign in still know it is you. It does stop a café hotspot from reading the pages inside the tunnel.</p>
+      <div class="card-grid">
+        <article class="card"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16"/><path d="M12 4v16"/><circle cx="12" cy="12" r="8"/></svg></span><h3>Open path</h3><p>Without a VPN, the local network can see which servers you contact.</p></article>
+        <article class="card"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Encrypted session</h3><p>With FalconX-Fast VPN Proxy connected, that network sees one encrypted session. Websites see the server’s address instead of yours.</p></article>
+        <article class="card"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3"/><path d="M5 19c1.2-3 3.2-4.5 7-4.5s5.8 1.5 7 4.5"/></svg></span><h3>Still you</h3><p>Sites where you sign in still know it is you. A café hotspot cannot read the pages inside the tunnel.</p></article>
+      </div>
       <p><button class="btn btn-ghost" type="button" data-video="How FalconX-Fast VPN Proxy works">See the three steps</button></p>
     </div></section>
   </main>
   <div id="site-footer"></div>
   <script src="js/footer.js"></script>
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

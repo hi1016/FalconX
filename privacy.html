@@ -8,12 +8,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body data-page="privacy">
+<body data-page="privacy" class="fx-exact">
   <div id="site-header"></div>
   <script src="js/header.js"></script>
   <main id="content">
-    <section class="page-hero"><div class="container"><h1>Privacy policy</h1><p>Demo wording. This site does not operate a VPN service.</p></div></section>
+    <section class="page-hero"><div class="container hero-with-art"><div><p class="fx-kicker">Legal</p><h1>Privacy <em>policy</em></h1><p>Demo wording. This site does not operate a VPN service.</p></div><figure class="page-art scene"><img src="images/pages/page-privacy.png" alt="A falcon standing beside a closed chest"></figure></div></section>
     <section class="block"><div class="container prose">
       <p>Account email, plan choice, and password for the demo stay in local storage on your device. Contact form notes stay there too.</p>
       <p>The IP tool calls a public lookup service only when you press the button. FalconX-Fast VPN Proxy does not receive that result on a server of its own.</p>
@@ -22,6 +23,6 @@
   </main>
   <div id="site-footer"></div>
   <script src="js/footer.js"></script>
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

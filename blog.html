@@ -9,20 +9,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body data-page="blog">
+<body data-page="blog" class="fx-exact">
   <div id="site-header"></div>
   <script src="js/header.js"></script>
   <main id="content">
-    <section class="page-hero"><div class="container"><h1>Field notes</h1><p>Short writing from the FalconX-Fast VPN Proxy demo desk.</p></div></section>
+    <section class="page-hero"><div class="container hero-with-art"><div><p class="fx-kicker">Notes</p><h1>Field <em>notes</em></h1><p>Short writing from the FalconX-Fast VPN Proxy demo desk.</p></div><figure class="page-art scene"><img src="images/pages/page-blog.png" alt="A falcon beside a blank journal and a gold feather"></figure></div></section>
     <section class="block"><div class="container post-grid">
-      <article class="post"><p class="kicker">Protocols</p><h3>When to leave WireGuard</h3><p>Automatic mode is enough on open networks. Switch when the first handshake never finishes.</p><a href="blog-shadow.html">Read note</a></article>
-      <article class="post"><p class="kicker">Network</p><h3>Dedicated hardware, evening speed</h3><p>Why a crowded virtual server feels fine at noon and uneven after dinner.</p><a href="blog-speed.html">Read note</a></article>
-      <article class="post"><p class="kicker">Travel</p><h3>Hotel Wi-Fi without the guesswork</h3><p>A short checklist before you join a captive portal and open mail.</p><a href="blog-travel.html">Read note</a></article>
+      <article class="post"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><p class="kicker">Protocols</p><h3>When to leave WireGuard</h3><p>Automatic mode is enough on open networks. Switch when the first handshake never finishes.</p><a href="blog-shadow.html">Read note</a></article>
+      <article class="post"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 16l5-5 3 3 7-8"/><path d="M14 6h6v6"/></svg></span><p class="kicker">Network</p><h3>Dedicated hardware, evening speed</h3><p>Why a crowded virtual server feels fine at noon and uneven after dinner.</p><a href="blog-speed.html">Read note</a></article>
+      <article class="post"><span class="fx-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l6-6 4 3 8-8"/><path d="M14 6h7v7"/></svg></span><p class="kicker">Travel</p><h3>Hotel Wi-Fi without the guesswork</h3><p>A short checklist before you join a captive portal and open mail.</p><a href="blog-travel.html">Read note</a></article>
     </div></section>
   </main>
   <div id="site-footer"></div>
   <script src="js/footer.js"></script>
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
