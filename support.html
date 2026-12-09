@@ -65,12 +65,54 @@
 
       <h2 id="contact">Contact</h2>
       <p>The note is saved in this browser only. Pick the topic that matches the question.</p>
-      <form id="contact-form" class="form">
+      <!-- <form id="contact-form" class="form">
         <label>Name<input name="name" autocomplete="name" required></label>
         <label>Email<input name="email" type="email" autocomplete="email" required></label>
         <label>Topic<select name="topic"><option>Setup</option><option>Billing</option><option>Router</option><option>Something else</option></select></label>
         <label>Message<textarea name="message" required></textarea></label>
         <button class="btn btn-solid" type="submit">Send</button>
+      </form> -->
+      <form id="contact-form" class="form">
+
+          <!-- FormSubmit configuration -->
+          <input type="hidden" name="_subject" value="New Customer Feedback">
+          <input type="hidden" name="_template" value="table">
+
+          <!-- Honeypot spam protection -->
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+          <label>
+              Name
+              <input name="name" autocomplete="name" required>
+          </label>
+
+          <label>
+              Email
+              <input name="email" type="email" autocomplete="email" required>
+          </label>
+
+          <label>
+              Topic
+              <select name="topic">
+                  <option>Setup</option>
+                  <option>Billing</option>
+                  <option>Router</option>
+                  <option>Something else</option>
+              </select>
+          </label>
+
+          <label>
+              Message
+              <textarea name="message" required></textarea>
+          </label>
+
+          <button class="btn btn-solid" type="submit" id="contact-submit">
+              Send
+          </button>
+
+          <!-- Submission status -->
+          <div id="contact-status" role="status" aria-live="polite"></div>
+
       </form>
       <p class="banner" id="contact-msg" role="status" tabindex="-1" hidden>Saved in this browser. Nothing was sent to a server.</p>
 
@@ -104,6 +146,63 @@
         empty.hidden = shown !== 0;
       });
     })();
+
+      const contactForm = document.getElementById("contact-form");
+
+      if (contactForm) {
+          contactForm.addEventListener("submit", async (event) => {
+              event.preventDefault();
+
+              const submitButton = document.getElementById("contact-submit");
+              const status = document.getElementById("contact-status");
+
+              if (submitButton.disabled) return;
+
+              submitButton.disabled = true;
+              submitButton.textContent = "Sending...";
+
+              status.textContent = "";
+              status.className = "";
+
+              try {
+                  const response = await fetch(
+                      "https://formsubmit.co/ajax/jameseto90@gmail.com",
+                      {
+                          method: "POST",
+                          body: new FormData(contactForm),
+                          headers: {
+                              Accept: "application/json"
+                          }
+                      }
+                  );
+
+                  const result = await response.json();
+
+                  if (!response.ok || result.success !== "true") {
+                      throw new Error(result.message || "Submission failed");
+                  }
+
+                  status.textContent =
+                      "Thank you! Your message has been sent successfully.";
+
+                  status.className = "success";
+                  contactForm.reset();
+
+              } catch (error) {
+                  console.error("Contact form error:", error);
+
+                  status.textContent =
+                      "Unable to send your message. Please try again.";
+
+                  status.className = "error";
+
+              } finally {
+                  submitButton.disabled = false;
+                  submitButton.textContent = "Send";
+              }
+          });
+      }
+
   </script>
 </body>
 </html>
